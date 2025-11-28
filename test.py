@@ -1,5 +1,8 @@
 from google import genai
-GOOGLE_API_KEY='AIzaSyCGolAvZ6qXUh4JTLEtCwL9nkLVKVGBjTE'
+import os
+from dotenv import load_dotenv()
+load_dotenv()
+GOOGLE_API_KEY= os.getenv("GOOGLE_API_KEY")
 import warnings
 warnings.filterwarnings(
     "ignore",
